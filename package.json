@@ -1,0 +1,17 @@
+{
+  "name": "personal-testing-project",
+  "version": "0.1.0",
+  "description": "Personal testing laboratory and algorithmic suite",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node tests/runner.js",
+    "benchmark": "node benchmarks/run.js"
+  },
+  "keywords": [
+    "testing",
+    "benchmarks",
+    "algorithms"
+  ],
+  "author": "RazaSherazi09",
+  "license": "MIT"
+}
