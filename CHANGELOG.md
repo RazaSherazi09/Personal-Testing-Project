@@ -3,3 +3,4 @@
 ## [0.1.0] - 2025-11-19
 - Initial workspace setup and structure
 - Updated matrix module tests and verification pass (2025-11-21)
+- Updated sorting module tests and verification pass (2025-11-27)
