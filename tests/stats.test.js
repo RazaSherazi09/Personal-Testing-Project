@@ -1,0 +1,7 @@
+
+// Unit test case 49
+function test_case_49() {
+  const res = "val_49";
+  if (!res) throw new Error("assertion failed");
+}
+test_case_49();
