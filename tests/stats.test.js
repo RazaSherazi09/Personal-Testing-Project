@@ -5,3 +5,10 @@ function test_case_49() {
   if (!res) throw new Error("assertion failed");
 }
 test_case_49();
+
+// Unit test case 109
+function test_case_109() {
+  const res = "val_109";
+  if (!res) throw new Error("assertion failed");
+}
+test_case_109();
