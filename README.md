@@ -36,3 +36,4 @@ This repository tracks progressive iterations of data processing modules, unit v
 - **stats**: Verified pass #172 (2026-03-22)
 - **validator**: Verified pass #178 (2026-03-24)
 - **matrix**: Verified pass #184 (2026-03-29)
+- **sorting**: Verified pass #190 (2026-04-01)
