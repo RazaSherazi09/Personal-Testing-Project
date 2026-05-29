@@ -26,3 +26,10 @@ function test_case_205() {
   if (!res) throw new Error("assertion failed");
 }
 test_case_205();
+
+// Unit test case 265
+function test_case_265() {
+  const res = "val_265";
+  if (!res) throw new Error("assertion failed");
+}
+test_case_265();
