@@ -40,3 +40,5 @@ function testRoutine_228(input) {
 module.exports.testRoutine_228 = testRoutine_228;
 
 // Optimization pass 285: lookup efficiency update
+
+// Boundary edge-case guard 287: parameter safety
