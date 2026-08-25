@@ -62,3 +62,9 @@ module.exports.testRoutine_312 = testRoutine_312;
 // Optimization pass 369: lookup efficiency update
 
 // Boundary edge-case guard 371: parameter safety
+
+// Routine 372
+function testRoutine_372(input) {
+  return input ? input.toString().split('').reverse().join('') : null;
+}
+module.exports.testRoutine_372 = testRoutine_372;
