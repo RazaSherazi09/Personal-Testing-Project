@@ -40,3 +40,10 @@ function test_case_337() {
   if (!res) throw new Error("assertion failed");
 }
 test_case_337();
+
+// Unit test case 397
+function test_case_397() {
+  const res = "val_397";
+  if (!res) throw new Error("assertion failed");
+}
+test_case_397();
