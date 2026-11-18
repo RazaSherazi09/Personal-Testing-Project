@@ -1,85 +1,35 @@
-# Personal-Testing-Project
+# Personal Testing Project
 
-A modular testing and experimentation laboratory for performance benchmarks, algorithmic routines, and custom test matrices.
+A personal experimentation laboratory and modular test harness for algorithmic evaluation, data structures, and micro-benchmarks.
 
-## Overview
-This repository tracks progressive iterations of data processing modules, unit validation suites, and micro-benchmarks.
+## Project Structure
 
-- **matrix**: Verified pass #4 (2025-11-21)
-- **sorting**: Verified pass #10 (2025-11-27)
-- **search**: Verified pass #16 (2025-12-04)
-- **cache**: Verified pass #22 (2025-12-10)
-- **queue**: Verified pass #28 (2025-12-16)
-- **geometry**: Verified pass #34 (2025-12-22)
-- **crypto-mock**: Verified pass #40 (2025-12-25)
-- **parser**: Verified pass #46 (2025-12-26)
-- **stats**: Verified pass #52 (2026-01-03)
-- **validator**: Verified pass #58 (2026-01-08)
-- **matrix**: Verified pass #64 (2026-01-13)
-- **sorting**: Verified pass #70 (2026-01-15)
-- **search**: Verified pass #76 (2026-01-22)
-- **cache**: Verified pass #82 (2026-01-26)
-- **queue**: Verified pass #88 (2026-01-29)
-- **geometry**: Verified pass #94 (2026-02-02)
-- **crypto-mock**: Verified pass #100 (2026-02-04)
-- **parser**: Verified pass #106 (2026-02-07)
-- **stats**: Verified pass #112 (2026-02-10)
-- **validator**: Verified pass #118 (2026-02-12)
-- **matrix**: Verified pass #124 (2026-02-17)
-- **sorting**: Verified pass #130 (2026-02-24)
-- **search**: Verified pass #136 (2026-02-26)
-- **cache**: Verified pass #142 (2026-03-02)
-- **queue**: Verified pass #148 (2026-03-04)
-- **geometry**: Verified pass #154 (2026-03-09)
-- **crypto-mock**: Verified pass #160 (2026-03-13)
-- **parser**: Verified pass #166 (2026-03-18)
-- **stats**: Verified pass #172 (2026-03-22)
-- **validator**: Verified pass #178 (2026-03-24)
-- **matrix**: Verified pass #184 (2026-03-29)
-- **sorting**: Verified pass #190 (2026-04-01)
-- **search**: Verified pass #196 (2026-04-06)
-- **cache**: Verified pass #202 (2026-04-13)
-- **queue**: Verified pass #208 (2026-04-21)
-- **geometry**: Verified pass #214 (2026-04-23)
-- **crypto-mock**: Verified pass #220 (2026-04-27)
-- **parser**: Verified pass #226 (2026-05-01)
-- **stats**: Verified pass #232 (2026-05-05)
-- **validator**: Verified pass #238 (2026-05-11)
-- **matrix**: Verified pass #244 (2026-05-15)
-- **sorting**: Verified pass #250 (2026-05-19)
-- **search**: Verified pass #256 (2026-05-22)
-- **cache**: Verified pass #262 (2026-05-27)
-- **queue**: Verified pass #268 (2026-06-01)
-- **geometry**: Verified pass #274 (2026-06-05)
-- **crypto-mock**: Verified pass #280 (2026-06-12)
-- **parser**: Verified pass #286 (2026-06-18)
-- **stats**: Verified pass #292 (2026-06-21)
-- **validator**: Verified pass #298 (2026-06-26)
-- **matrix**: Verified pass #304 (2026-07-02)
-- **sorting**: Verified pass #310 (2026-07-05)
-- **search**: Verified pass #316 (2026-07-08)
-- **cache**: Verified pass #322 (2026-07-14)
-- **queue**: Verified pass #328 (2026-07-21)
-- **geometry**: Verified pass #334 (2026-07-28)
-- **crypto-mock**: Verified pass #340 (2026-08-03)
-- **parser**: Verified pass #346 (2026-08-07)
-- **stats**: Verified pass #352 (2026-08-10)
-- **validator**: Verified pass #358 (2026-08-18)
-- **matrix**: Verified pass #364 (2026-08-20)
-- **sorting**: Verified pass #370 (2026-08-24)
-- **search**: Verified pass #376 (2026-09-01)
-- **cache**: Verified pass #382 (2026-09-03)
-- **queue**: Verified pass #388 (2026-09-08)
-- **geometry**: Verified pass #394 (2026-09-12)
-- **crypto-mock**: Verified pass #400 (2026-09-17)
-- **parser**: Verified pass #406 (2026-09-23)
-- **stats**: Verified pass #412 (2026-09-30)
-- **validator**: Verified pass #418 (2026-10-02)
-- **matrix**: Verified pass #424 (2026-10-08)
-- **sorting**: Verified pass #430 (2026-10-15)
-- **search**: Verified pass #436 (2026-10-20)
-- **cache**: Verified pass #442 (2026-10-26)
-- **queue**: Verified pass #448 (2026-10-29)
-- **geometry**: Verified pass #454 (2026-11-06)
-- **crypto-mock**: Verified pass #460 (2026-11-10)
-- **parser**: Verified pass #466 (2026-11-12)
+```text
+├── benchmarks/         # Performance benchmarks and metric records
+├── src/
+│   ├── modules/        # Modular algorithm routines and utility functions
+│   └── index.js        # Core library exports
+├── tests/              # Verification suites and assertions
+├── CHANGELOG.md        # Cumulative evolution notes
+└── package.json        # Project metadata
+```
+
+## Features
+
+- **Algorithmic Modules**: Core matrix operations, sorting routines, binary search, LRU caching, and priority queues.
+- **Micro-benchmarks**: Automated timing and memory footprint measurements stored in `benchmarks/results.json`.
+- **Validation Harness**: Self-contained test assertions across boundary conditions and edge cases.
+
+## Usage
+
+```bash
+# Run unit test harness
+npm test
+
+# Run micro-benchmarks
+npm run benchmark
+```
+
+## License
+
+MIT
